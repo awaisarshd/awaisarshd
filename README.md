@@ -59,13 +59,6 @@ Building cloud-native .NET platforms, enterprise integrations, and reliable prod
 - Modernizing platforms with better performance, maintainability, and developer experience
 - Applying AI-first thinking where it improves delivery and product capability
 
-## GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=awaisarshd&show_icons=true&hide_border=true&theme=transparent" alt="Awais Arshad GitHub stats" />
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=awaisarshd&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
-</p>
-
 ## Connect
 
 - LinkedIn: [linkedin.com/in/imawaisarshad](https://www.linkedin.com/in/imawaisarshad/)
