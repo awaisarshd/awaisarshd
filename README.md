@@ -1,64 +1,40 @@
 <div align="center">
 
-# Hi, I'm Awais Arshad
+# Awais Arshad
 
-### Senior / Lead Full-Stack Software Engineer
+**Senior / Lead Full-Stack Software Engineer** · .NET & Azure · 10+ years
 
-Building cloud-native .NET platforms, enterprise integrations, and reliable product experiences.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-imawaisarshad-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imawaisarshad/)
+![Currently](https://img.shields.io/badge/currently-Independer-0A66C2?style=flat-square) ![Location](https://img.shields.io/badge/based%20in-Netherlands-0A66C2?style=flat-square) [![LinkedIn](https://img.shields.io/badge/LinkedIn-imawaisarshad-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imawaisarshad/)
 
 </div>
 
-## About me
+---
 
-- 10+ years of experience delivering software across e-commerce, logistics, and fintech
-- Strong backend focus with **.NET, C#, Azure, distributed systems, messaging, and enterprise integrations**
-- Comfortable leading architecture work, improving reliability, and partnering closely with stakeholders
-- Also experienced with **React, Angular, TypeScript, and React Native** for product-facing delivery
+I build cloud-native .NET platforms and enterprise integrations for e-commerce, logistics, and fintech — from architecture through delivery. Also comfortable end-to-end with React, Angular, and React Native.
 
-## What I work with
+### Recent work
 
-**Backend & architecture**
+- 🛒 **CoolBlue** — Owned the delivery time-slot pricing platform end-to-end: architected dynamic, fine-grained pricing controls and cut the core endpoint's response time 90% (22ms → 3-4ms)
+- 📦 **TransCore** — Built and helped lead delivery of high-performance apps serving millions of users daily, spanning an OCR pipeline (+70% accuracy), enterprise messaging/ESB integrations, and centralized observability
+- 🚚 **ME Services** — Shipped a React Native app for real-time driver tracking and led a DevOps overhaul that cut lead time 20% and lifted team productivity 35%
+- 🏦 **Independer** — Leading a .NET 8 platform migration and building critical third-party integrations (KVK, KIWA) while overhauling system observability and resolving high-priority security issues
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=flat&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF%20Core-68217A?style=flat&logo=nuget&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-1E293B?style=flat)
-![CQRS](https://img.shields.io/badge/CQRS-0f172a?style=flat)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-![MassTransit](https://img.shields.io/badge/MassTransit-6B46C1?style=flat)
-![OAuth 2.0](https://img.shields.io/badge/OAuth%202.0-0F172A?style=flat)
-![OpenID Connect](https://img.shields.io/badge/OpenID%20Connect-0F172A?style=flat)
+### Stack
 
-**Cloud, data & delivery**
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat&logo=datadog&logoColor=white)
+<div align="center">
 
-**Frontend**
+<br />
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+<sub>Always up for a conversation about architecture, integrations, or performance.</sub>
 
-## Focus areas
-
-- Designing scalable backend services and integration-heavy systems
-- Building observable, secure, and reliable cloud applications
-- Modernizing platforms with better performance, maintainability, and developer experience
-- Applying AI-first thinking where it improves delivery and product capability
-
-## Connect
-
-- LinkedIn: [linkedin.com/in/imawaisarshad](https://www.linkedin.com/in/imawaisarshad/)
+</div>
